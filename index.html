@@ -44,7 +44,7 @@ button.action{margin-top:8px;width:100%;padding:12px;border:0;border-radius:9px;
 .address{margin-top:8px;padding:10px;border-radius:8px;background:#f1f6f6;min-height:20px}
 .total{font-size:28px;font-weight:800;text-align:center;margin:8px 0}
 .note{font-size:12px;color:#607277;line-height:1.6}
-#itemCategorySelect,#itemSelect{width:100%;min-width:0}.item-add-row{grid-template-columns:1fr 1.25fr .48fr}
+#itemCategorySelect,#itemSelect{width:100%;min-width:0;grid-column:1/-1}.item-add-row{grid-template-columns:minmax(0,1fr) 88px}.item-add-row #itemQty{grid-column:2;width:100%;min-width:0}
 .item-row{display:grid;grid-template-columns:1fr 52px 34px;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #e7eeee}
 .item-name{font-size:14px}
 .bed-assembly-panel{margin:14px 0 12px;padding:14px;border:2px solid #d4af37;border-radius:12px;background:#fffdf6;color:#16343a}
@@ -105,7 +105,7 @@ button.action{margin-top:8px;width:100%;padding:12px;border:0;border-radius:9px;
 .quote-table td:nth-child(2) .floor-rate{display:inline-block;white-space:nowrap}
 .quote-total{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:14px;border-radius:10px;background:#eaf7f6;font-weight:800}
 .quote-total-amount{font-size:22px;color:#168b8b;white-space:nowrap}
-@media(max-width:480px){.item-add-row{grid-template-columns:1fr 1fr 56px}.date-row{grid-template-columns:1fr 1fr}.top-save-controls{flex-direction:column;align-items:stretch;gap:8px}.top-save-controls>.note{width:100%;min-width:0;overflow-wrap:normal;word-break:normal}.saved-data-actions{width:100%;min-width:0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}.saved-data-expiry{text-align:left;font-size:9px;line-height:1.4;flex:1 1 0;min-width:0;overflow-wrap:normal;word-break:normal}.clear-saved-button{align-self:center}}
+@media(max-width:480px){.item-add-row{grid-template-columns:minmax(0,1fr) 72px}.date-row{grid-template-columns:1fr 1fr}.top-save-controls{flex-direction:column;align-items:stretch;gap:8px}.top-save-controls>.note{width:100%;min-width:0;overflow-wrap:normal;word-break:normal}.saved-data-actions{width:100%;min-width:0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}.saved-data-expiry{text-align:left;font-size:9px;line-height:1.4;flex:1 1 0;min-width:0;overflow-wrap:normal;word-break:normal}.clear-saved-button{align-self:center}}
 
 /* E2: 運搬車両・積載量の案内（ゴールド） */
 .sorin-transport-notice{margin:-8px 0 20px;padding:13px 14px;border:1px solid #e5d7a9;border-left:4px solid #d4af37;border-radius:10px;background:#fffcf3;color:#3d382a;font-size:12px;line-height:1.7}
